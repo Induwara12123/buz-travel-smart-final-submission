@@ -1,0 +1,45 @@
+# ===== SECRETS - NEVER COMMIT =====
+.env
+.env.*
+!.env.example
+buz-backend/.env
+buz-app/.env
+buz-app/android/key.properties
+buz-backend/*.log
+
+# ===== NODE / BACKEND =====
+buz-backend/node_modules/
+buz-backend/generated/
+
+# ===== FLUTTER BUILD ARTIFACTS =====
+buz-app/build/
+buz-app/.dart_tool/
+buz-app/.flutter-plugins
+buz-app/.flutter-plugins-dependencies
+
+# ===== FLUTTER IOS GENERATED =====
+buz-app/ios/Flutter/Generated.xcconfig
+buz-app/ios/Flutter/ephemeral/
+buz-app/ios/Flutter/flutter_export_environment.sh
+buz-app/ios/Runner/GeneratedPluginRegistrant.h
+buz-app/ios/Runner/GeneratedPluginRegistrant.m
+
+# ===== FLUTTER ANDROID GENERATED =====
+buz-app/android/local.properties
+buz-app/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+buz-app/android/.gradle/
+buz-app/android/.kotlin/
+buz-app/android/build/
+
+# ===== IDEA / ANDROID STUDIO =====
+.idea/
+*.iml
+buz-app/.idea/
+
+# ===== MISC =====
+install_cmdline_tools.ps1
+buz-backend/TEST-RESULTS.md
+buz-backend/test-api.js
+buz-backend/prisma/*.db
+buz-backend/prisma/*.db-journal
+buz-backend/dev.db
